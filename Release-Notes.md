@@ -1,7 +1,7 @@
 **Release Notes - Coming Soon**
 
 
-###**Release ##**
+#**Release Version**
 ***
 | Hotfix # 	| Hotfix Details 	|
 |----------	|----------------	|
