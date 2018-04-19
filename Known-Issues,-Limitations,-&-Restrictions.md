@@ -1,4 +1,4 @@
-# **Known Issues List - Coming Soon**
+# **Known Issues List**
 
 | Issue # 	| Issue 	| Issue Details 	|
 |---------	|-------	|---------------	|
