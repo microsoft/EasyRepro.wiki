@@ -1,21 +1,21 @@
 
 **Table of Contents**
 
-* [WEB CLIENT API](https://github.com/Microsoft/EasyRepro/wiki/Web-Client-Documentation#WEB-CLIENT-API)
-* [WEB CLIENT BROWSER](https://github.com/Microsoft/EasyRepro/wiki/Web-Client-Documentation#WEB-CLIENT-BROWSER)
-* [WEB CLIENT SAMPLES](https://github.com/Microsoft/EasyRepro/wiki/Web-Client-Documentation#WEB-CLIENT-SAMPLES)
+* [Web Client API](https://github.com/Microsoft/EasyRepro/wiki/Web-Client-Documentation#Web-Client-API)
+* [Web Client Browser](https://github.com/Microsoft/EasyRepro/wiki/Web-Client-Documentation#Web-Client-Browser)
+* [Web Client Samples](https://github.com/Microsoft/EasyRepro/wiki/Web-Client-Documentation#Web-Client-Samples)
 
 
 
-# **WEB CLIENT API**
+# **Web Client API**
 
 
 
 
-# **WEB CLIENT BROWSER**
+# **Web Client Browser**
 
 
 
-# **WEB CLIENT SAMPLES**
+# **Web Client Samples**
 
 
