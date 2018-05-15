@@ -1,5 +1,8 @@
 # Getting Started with EasyRepro
 
+> This page is designed to help setup EasyRepro using Visual Studio 2017. Once setup is complete within Visual Studio, the remaining steps will provide guidance to execute a sample test. For more detailed scenarios, see the **[Walkthrough Examples](https://github.com/Microsoft/EasyRepro/wiki/Walkthrough-Examples)** page
+
+
 ## Prerequisites
  -	Visual Studio 2015 or 2017
  -	Supported Operating System (Windows 7 / 8 / 8.1 / 10 or Windows Server 2008 / 2008 R2 / 2012 / 2012 R2)
