@@ -5,4 +5,5 @@
 5. [Unified Interface Documentation](https://github.com/Microsoft/EasyRepro/wiki/Unified-Interface-Documentation)
 6. [Known Issues, Limitations, and Restrictions](https://github.com/Microsoft/EasyRepro/wiki/Known-Issues,-Limitations,-&-Restrictions)
 7. [Community Contributions](https://github.com/Microsoft/EasyRepro/wiki/Community-Contributions)
+8. [Walkthrough Examples](https://github.com/Microsoft/EasyRepro/wiki/Walkthrough-Examples)
 
