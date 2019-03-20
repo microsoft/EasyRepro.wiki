@@ -6,4 +6,6 @@
 6. [Known Issues, Limitations, and Restrictions](https://github.com/Microsoft/EasyRepro/wiki/Known-Issues,-Limitations,-&-Restrictions)
 7. [Community Contributions](https://github.com/Microsoft/EasyRepro/wiki/Community-Contributions)
 8. [Walkthrough Examples](https://github.com/Microsoft/EasyRepro/wiki/Walkthrough-Examples)
+9. [Azure DevOps Test Execution](https://github.com/Microsoft/EasyRepro/wiki/Azure-DevOps-Test-Execution)
+10. [Troubleshooting](https://github.com/Microsoft/EasyRepro/wiki/Troubleshooting)
 
